@@ -1,1 +1,2 @@
 Git remote repository collaboration example.
+Change made by second developer. 
